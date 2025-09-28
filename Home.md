@@ -152,7 +152,7 @@ Zigbee координатор в виде сетевого шлюза ZigStar LA
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/RFS_ZIGSTAR_V3/tree/main/files) <sup>**- Gerber/BOM/Schematic/Firmware для всех кто желает самостоятельно изготовить этот устройство**</sup>
 
-[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/[telink-watermeter-zigbee](https://oshwlab.com/novgorod73/zigstarlan)) <sup>**- Full open source project on EasyEDA**</sup>
+[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/zigstarlan) <sup>**- Full open source project on EasyEDA**</sup>
 
 ## Где можно обсудить и купить Zigbee DIY устройства
 
